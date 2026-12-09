@@ -1,0 +1,6 @@
+# Ignore everything except APKs and repository metadata
+*
+!*/
+!*.apk
+!.gitignore
+!README.md
