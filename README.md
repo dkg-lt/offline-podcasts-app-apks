@@ -5,6 +5,7 @@
 Download long-form YouTube interviews, tech talks, lectures, and video essays as compact **OPUS, M4A, or MP3** audio files and listen anywhere with **background and lockscreen playback** — no YouTube Premium, no Google account, no API keys, and no mobile data drain.
 
 > **Minimum requirement:** Android 8.0 (Oreo, API 26) or higher.  
+> **Support development:** [Donate via PayPal (paypal.me/dkglt)](https://paypal.me/dkglt)
 
 ---
 
@@ -35,13 +36,25 @@ All 4 APKs have the **exact same features** — the only difference is the CPU a
 - Add channels using a **YouTube channel URL**, an **`@handle`** (e.g., `@lexfridman`), or a raw **`UC…` channel ID**.
 - Automatically fetches the channel name, avatar, and **15 latest videos** (with durations) via YouTube's public RSS feeds — no Google sign-in and no YouTube Data API key required.
 
+<p align="center">
+  <img src="./screenshots/01-add-youtube-channel.png" alt="Add YouTube channel dialog in Podcasts Offline using @handle and group selection" width="280" />
+</p>
+
 ### 2. Custom Topic Groups & Clean Channel Organization
 - Create, rename, and delete custom groups such as **Tech**, **History**, **Science**, or **Comedy**.
 - Filter your feed with one-tap group chips, move channels between groups anytime, and expand or collapse channel cards to browse recent episodes cleanly.
 
+<p align="center">
+  <img src="./screenshots/02-custom-topic-groups.png" alt="Channels organized into Tech, Science, and History topic groups with filter chips" width="280" />
+</p>
+
 ### 3. On-Device YouTube Audio Downloader (`yt-dlp` + `FFmpeg`)
 - Extracts audio directly on your phone using `youtubedl-android` (`yt-dlp` + `FFmpeg`) — no external converter websites or third-party servers.
 - Reliable background downloading powered by Android **WorkManager** with live percentage progress, foreground download notifications, download queuing, cancel, and one-tap retry on failure.
+
+<p align="center">
+  <img src="./screenshots/03-download-episodes.png" alt="Expanded YouTube channel feed showing saved episodes, active download progress, queued items, and one-tap audio download" width="280" />
+</p>
 
 ### 4. Flexible Audio Formats & Bitrates for Maximum Storage Savings
 Choose the exact balance of audio quality and file size in Settings:
@@ -50,12 +63,20 @@ Choose the exact balance of audio quality and file size in Settings:
 - **MP3 (`.mp3`)** — Universal compatibility across virtually every media player and device.
 - **5 Bitrate Presets:** `48 kbps` (~22 MB/hr), `64 kbps` (~29 MB/hr), `96 kbps` (~43 MB/hr), `128 kbps` (~58 MB/hr), and `192 kbps` (~86 MB/hr).
 
+<p align="center">
+  <img src="./screenshots/04-audio-format-bitrate.png" alt="Audio Format (OPUS, M4A, MP3) and Audio Bitrate settings with estimated MB per hour" width="280" />
+</p>
+
 ### 5. Built-In Offline Podcast Player with Background & Lockscreen Playback
 - Powered by **AndroidX Media3 (ExoPlayer + MediaSession)** for seamless background playback, lockscreen controls, speech-optimized audio focus, and automatic pause when headphones disconnect.
 - **Persistent Mini-Player Bar** with artwork, episode title, live progress bar, play/pause, and dismiss controls.
 - **Expanded Player Sheet** with a scrubbable seek bar, **-10s / +30s** podcast skip buttons, and one-tap file deletion.
 - **Variable Playback Speed:** `0.75x`, `1.0x`, `1.25x`, `1.5x`, `1.75x`, and `2.0x`.
 - **Remember Playback Position:** Automatically saves your spot and resumes each episode right where you left off.
+
+<p align="center">
+  <img src="./screenshots/05-offline-podcast-player.png" alt="Built-in offline podcast player sheet with playback speed, -10s/+30s skip buttons, and scrubbable seek bar" width="280" />
+</p>
 
 ### 6. Real Audio Files Stored in Your Public `Music` Folder
 - Every downloaded episode is saved to `Music/PodcastsOffline/<Group>/<Channel>/` via Android MediaStore.
@@ -65,15 +86,27 @@ Choose the exact balance of audio quality and file size in Settings:
 - Track **Active & Queued** downloads with real-time progress bars, cancel, and retry buttons.
 - Browse your **Saved Offline** library with total episode count and storage used, plus quick actions to **Play**, **Open in External App**, **Share**, or **Delete**.
 
+<p align="center">
+  <img src="./screenshots/06-downloads-storage-manager.png" alt="Downloads Manager showing active progress, saved offline episodes in Music/PodcastsOffline, external player/share actions, and mini-player bar" width="280" />
+</p>
+
 ### 8. Auto-Refresh, One-Tap `yt-dlp` Updates & Built-In App Updater
 - Enable **Check channels on app load** to automatically pull new episodes when you open the app, or refresh individual channels or all channels manually.
 - Update the embedded **`yt-dlp` engine** (**Stable** or **Nightly**) directly inside **Settings** with one tap — no need to wait for an app update if YouTube changes its extractor.
 - Check for and install **new app releases** directly inside **Settings** with automatic architecture (ABI) matching from this repository.
 
+<p align="center">
+  <img src="./screenshots/07-auto-updates-ytdlp-engine.png" alt="Settings screen showing auto-check on load, save folder path, one-tap yt-dlp Stable/Nightly updates, and in-app APK updater" width="280" />
+</p>
+
 ### 9. Modern Material 3 UI, Dark Mode & Multi-Language Support
 - Switch instantly between **Light** and **Dark** themes.
 - Adaptive Material 3 (Jetpack Compose) layout optimized for both **portrait** and **landscape** screens.
 - Built-in instant language switching for **English**, **Lietuvių (Lithuanian)**, and **Русский (Russian)**.
+
+<p align="center">
+  <img src="./screenshots/08-dark-mode-languages.png" alt="Podcasts Offline Dark Mode showing instant English, Lithuanian, and Russian language switching and theme toggle" width="280" />
+</p>
 
 ### 10. 100% Free, Ad-Free & Private
 - No ads, no subscriptions, no accounts, and no analytics or cloud tracking. All subscriptions, playback positions, and settings stay locally on your device.
@@ -131,4 +164,12 @@ v1.0.0/
 └── ...
 ```
 
-For source code, build instructions, and issue tracking, visit the main repository: **[dkg-lt/offline-podcasts-app](https://github.com/dkg-lt/offline-podcasts-app)**.
+---
+
+## Support Development
+
+*Podcasts Offline* is 100% free, open-source, and ad-free. If you find it useful, you can support ongoing development and maintenance via PayPal:
+
+[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/dkglt)
+
+Direct link: **[paypal.me/dkglt](https://paypal.me/dkglt)**

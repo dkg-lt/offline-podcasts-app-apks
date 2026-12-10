@@ -1,6 +1,7 @@
-# Ignore everything except APKs and repository metadata
+# Ignore everything except APKs, screenshots, and repository metadata
 *
 !*/
 !*.apk
+!screenshots/*.png
 !.gitignore
 !README.md
